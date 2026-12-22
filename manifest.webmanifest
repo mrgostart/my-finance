@@ -1,0 +1,10 @@
+{
+  "name": "Мои финансы",
+  "short_name": "Финансы",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f4f6fa",
+  "theme_color": "#111827",
+  "description": "Личный финансовый учёт доходов и расходов.",
+  "icons": []
+}
